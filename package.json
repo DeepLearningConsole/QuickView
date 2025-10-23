@@ -1,0 +1,35 @@
+{
+  "name": "QuickView",
+  "private": true,
+  "author": "WD-CHINA",
+  "version": "1.0.4",
+  "description": "ai app",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run generate-icon && vue-tsc && vite build && electron-builder",
+    "preview": "vite preview",
+    "generate-icon": "node scripts/generate-icon.js && node scripts/convert-icon.js",
+    "release:patch": "node scripts/bump-version.js patch && npm run build",
+    "release:minor": "node scripts/bump-version.js minor && npm run build",
+    "release:major": "node scripts/bump-version.js major && npm run build",
+    "release": "npm run release:patch"
+  },
+  "dependencies": {
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.15",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "electron": "^38.3.0",
+    "electron-builder": "^26.0.12",
+    "sharp": "^0.34.4",
+    "tailwindcss": "^4.1.15",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.11",
+    "vite-plugin-electron": "^0.29.0",
+    "vite-plugin-electron-renderer": "^0.14.6",
+    "vue-tsc": "^3.1.1"
+  },
+  "main": "dist-electron/main.js"
+}

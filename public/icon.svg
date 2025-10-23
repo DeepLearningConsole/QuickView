@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- 背景圆形 -->
+    <circle cx="512" cy="512" r="460" fill="url(#gradient)" />
+    
+    <!-- 速览图标主体 - 简化的"速"字 -->
+    <path d="M412 312C412 312 612 312 712 312C762 312 812 362 812 412V612C812 662 762 712 712 712H412C362 712 312 662 312 612V412C312 362 362 312 412 312Z" 
+          fill="white" fill-opacity="0.95"/>
+    
+    <!-- 动态线条效果 -->
+    <path d="M462 412L662 412M462 512L562 512M462 612L612 612" 
+          stroke="#1D4ED8" stroke-width="40" stroke-linecap="round"/>
+    
+    <!-- 渐变定义 -->
+    <defs>
+        <linearGradient id="gradient" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#3B82F6"/>
+            <stop offset="100%" stop-color="#1D4ED8"/>
+        </linearGradient>
+    </defs>
+</svg>
