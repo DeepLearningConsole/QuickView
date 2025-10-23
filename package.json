@@ -2,8 +2,8 @@
   "name": "QuickView",
   "private": true,
   "author": "WD-CHINA",
-  "version": "1.0.4",
-  "description": "ai app",
+  "version": "1.0.0",
+  "description": "一个现代化的跨平台网站快速访问工具",
   "type": "module",
   "scripts": {
     "dev": "vite",
