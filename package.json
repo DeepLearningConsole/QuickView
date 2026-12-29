@@ -1,7 +1,7 @@
 {
   "name": "QuickView",
   "private": true,
-  "author": "WD-CHINA",
+  "author": "DeepLearningConsole",
   "version": "1.0.0",
   "description": "一个现代化的跨平台网站快速访问工具",
   "type": "module",
