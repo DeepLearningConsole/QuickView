@@ -5,7 +5,7 @@
   
   <p>一个现代化的跨平台网站快速访问工具</p>
   
-  [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/WD-CHINA/QuickView)
+  [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/DeepLearningConsole/QuickView)
   [![Electron](https://img.shields.io/badge/Electron-38.3.0-47848f.svg)](https://www.electronjs.org/)
   [![Vue](https://img.shields.io/badge/Vue-3.5.22-42b883.svg)](https://vuejs.org/)
   [![TypeScript](https://img.shields.io/badge/TypeScript-5.9.3-3178c6.svg)](https://www.typescriptlang.org/)
@@ -58,7 +58,7 @@
 ### 克隆仓库
 
 ```bash
-git clone https://github.com/WD-CHINA/QuickView.git
+git clone https://github.com/DeepLearningConsole/QuickView.git
 cd QuickView
 ```
 
@@ -268,6 +268,6 @@ VITE_DEV_SERVER_PORT=5173
 
 如果您有任何问题或建议，请通过以下方式联系：
 
-- 提交 [Issue](https://github.com/WD-CHINA/QuickView/issues)
+- 提交 [Issue](https://github.com/DeepLearningConsole/QuickView/issues)
 
 ---
